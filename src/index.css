@@ -1,0 +1,13 @@
+@import "tailwindcss";
+#inputPassword::-ms-reveal,
+#inputPassword::-ms-clear,
+#inputPassword::-webkit-textfield-decoration-container {
+  display: none;
+}
+
+@layer components{
+    .mycontainer{
+        @apply container px-40 py-16 mx-auto;
+
+    }
+}
